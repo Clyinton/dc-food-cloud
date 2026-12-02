@@ -1,4 +1,10 @@
 {
-  "version": "3.0.0",
-  "page": "https://wwblw.lanzouv.com/b00v0fasmd"
+  "version": "3.1.1",
+  "page": "https://wwblw.lanzouv.com/b00v0fasmd",
+  "urls": [
+    "https://clyinton.dpdns.org/api/v1/public/client-jar?v=3.1.1",
+    "https://dcfood.moel.top/api/v1/public/client-jar?v=3.1.1"
+  ],
+  "sha256": "ea8bec818033754a2ec5badb5b65675ff1b5f18ce5378d9da26e38a902986344",
+  "size": 5701938
 }
